@@ -14,7 +14,6 @@
   <img src="https://img.shields.io/badge/LINUX-0C0E12?style=for-the-badge&logo=linux&logoColor=EA580C" alt="LINUX">
   <img src="https://img.shields.io/badge/PROXMOX-0C0E12?style=for-the-badge&logo=proxmox&logoColor=EA580C" alt="PROXMOX">
   <img src="https://img.shields.io/badge/PYTHON-0C0E12?style=for-the-badge&logo=python&logoColor=EA580C" alt="PYTHON">
-  <img src="https://img.shields.io/badge/ZABBIX-0C0E12?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIgMTJoNGwzLTggNiAxNiAzLThoNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRUE1ODBDIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B" alt="ZABBIX">
   <img src="https://img.shields.io/badge/GITHUB%20ACTIONS-0C0E12?style=for-the-badge&logo=githubactions&logoColor=EA580C" alt="GITHUB ACTIONS">
 </p>
 
@@ -39,7 +38,7 @@
 
 - **01 · Web & Sistemas:** Sites institucional e comercial de alta performance, interfaces sob medida e sistemas web modernos com foco em velocidade, SEO técnico e experiência de uso.
 - **02 · Cloud AWS & Serverless:** Arquitetura escalável na AWS (S3, CloudFront, Lambda, API Gateway, DynamoDB, ACM), proteção e borda com Cloudflare, pipelines CI/CD e segurança com IAM/OIDC.
-- **03 · Infra Física & Redes:** Projetos de redes corporativas, virtualização on-premises (Proxmox VE), servidores, monitoramento contínuo (Zabbix) e segurança inteligente.
+- **03 · Infra Física & Redes:** Projetos de redes corporativas, virtualização on-premises (Proxmox VE), servidores, monitoramento contínuo e segurança inteligente.
 
 <div align="center">
 
